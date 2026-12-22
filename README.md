@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Saleh Otman
 
-<!--
-**Sa-Ot/Sa-Ot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Science student at JMC (graduating 2028), looking for my first role in software development.
+I enjoy problem-solving and building things that work end to end, from the database to the API.
 
-Here are some ideas to get you started:
+### Tech
+**Languages:** Python · C · C++ · SQL  
+**Backend:** Flask · REST APIs · SQLAlchemy · SQLite · asyncio  
+**Tools:** Git & GitHub · Docker · Linux / Bash · pytest · Wireshark  
+**Networking:** TCP/IP · DNS · DHCP · NAT · Subnetting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+**[Gemini Explainer](https://github.com/Sa-Ot/gemini-explainer)**: a Python service that explains PowerPoint presentations slide by slide using the Gemini API. Flask REST API, background worker, SQLAlchemy/SQLite data model, concurrent API calls with asyncio, and end-to-end tests with pytest.
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/salehotman)
